@@ -1,0 +1,124 @@
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+/* Glass Navbar */
+.glass-nav {
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(8px);
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  color: #fff;
+}
+
+.hero h1 {
+  font-weight: 600;
+  animation: fadeDown 1s ease;
+}
+
+.hero p {
+  opacity: 0.9;
+}
+
+/* Dashboard */
+.dashboard {
+  margin-top: -40px;
+  margin-bottom: 60px;
+}
+
+/* Cards */
+.modern-card {
+  border: none;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.modern-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Buttons */
+.btn-gradient {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border: none;
+  color: #fff;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.btn-gradient:hover {
+  opacity: 0.9;
+}
+
+/* Table */
+table thead {
+  background: #f3f4f6;
+}
+
+table th {
+  font-weight: 600;
+}
+
+/* Footer */
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.7);
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Animations */
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-in-left {
+  animation: slideLeft 1s ease;
+}
+
+.slide-in-right {
+  animation: slideRight 1s ease;
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
